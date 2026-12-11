@@ -36,11 +36,22 @@ Netflix_Data_Analysis/
 │   └── Netflix_Data_Analysis.ipynb
 │
 ├── visualizations/
+│   └── Netflix_Da
 │
 ├── documentation/
+│   └── Netflix_Project_Report.pdf
 │
 └── README.md
 ```
+
+## 📂 Project Files & Reports
+* 📊 **[View Jupyter Notebook (Code & Analysis)](https://github.com)**
+* 📄 **[View Project Report (PDF)](https://github.com)**
+* 📁 **[Download Dataset (CSV)](https://github.com)**
+
+## 📈 Key Visualizations
+![Netflix Dashboard](visualizations/netflix_dashboard.png)
+![Content Type](visualizations/content_type.png)
 
 ## Project Workflow
 1. Dataset Collection
