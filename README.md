@@ -43,9 +43,8 @@ Netflix_Data_Analysis/
 │
 └── README.md
 ```
-
 ## 📂 Project Files & Reports
-* 📊 **[View Jupyter Notebook (Code & Analysis)](notebooks/Netflix_Data_Analysis.ipynb)**
+* 📊 **[View Jupyter Notebook (Code & Analysis)](https://nbviewer.org/github/Karthik11-coder/Netflix_Data_Analysis/blob/main/notebooks/Netflix_Data_Analysis.ipynb))**
 * 📄 **[View Project Report (PDF)](documentation/Netflix_Project_Report.pdf)**
 * 📁 **[Download Dataset (CSV)](dataset)**
 
