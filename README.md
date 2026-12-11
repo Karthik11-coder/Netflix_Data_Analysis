@@ -45,7 +45,7 @@ Netflix_Data_Analysis/
 ```
 
 ## 📂 Project Files & Reports
-* 📊 **[View Jupyter Notebook (Code & Analysis)](https://github.com)**
+* 📊 **[View Jupyter Notebook (Code & Analysis)](notebooks/Netflix_Data_Analysis.ipynb)**
 * 📄 **[View Project Report (PDF)](https://github.com)**
 * 📁 **[Download Dataset (CSV)](https://github.com)**
 
