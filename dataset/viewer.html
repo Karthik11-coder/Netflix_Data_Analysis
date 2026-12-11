@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Netflix Dataset Viewer</title>
+  <script src="https://cloudflare.com"></script>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    table { border-collapse: collapse; width: 100%; font-size: 13px; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+    th { background-color: #e50914; color: white; position: sticky; top: 0; }
+    tr:nth-child(even) { background-color: #f9f9f9; }
+  </style>
+</head>
+<body>
+  <h2>Netflix Dataset (First 200 Rows Preview)</h2>
+  <div id="table-container">Loading dataset...</div>
+  <script>
+    Papa.parse("netflix_titles.csv", {
+      download: true, header: true, preview: 200,
+      complete: function(results) {
+        let html = "<table><thead><tr>";
+        results.meta.fields.forEach(f => html += `<th>${f}</th>`);
+        html += "</tr></thead><tbody>";
+        results.data.forEach(row => {
+          html += "<tr>";
+          results.meta.fields.forEach(f => html += `<td>${row[f] || ""}</td>`);
+          html += "</tr>";
+        });
+        document.getElementById("table-container").innerHTML = html + "</tbody></table>";
+      }
+    });
+  </script>
+</body>
+</html>
