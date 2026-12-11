@@ -46,7 +46,9 @@ Netflix_Data_Analysis/
 ## 📂 Project Files & Reports
 * 📊 **[View Jupyter Notebook (Code & Analysis)](https://nbviewer.org/github/Karthik11-coder/Netflix_Data_Analysis/blob/main/notebooks/Netflix_Data_Analysis.ipynb))**
 * 📄 **[View Project Report (PDF)](documentation/Netflix_Project_Report.pdf)**
-* 📁 **[Download Dataset (CSV)](dataset/netflix_titles.csv)**
+* 📁 **[Download Dataset (CSV)](https://flatgithub.com/Karthik11-coder/Netflix_Data_Analysis?filename=dataset/netflix_titles.csv
+)**
+
 
 ## 📈 Key Visualizations
 * 📊 **[View Netflix Dashboard](visualizations/netflix_dashboard_2.png)** 
