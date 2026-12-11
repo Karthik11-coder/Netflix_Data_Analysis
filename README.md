@@ -107,9 +107,9 @@ pip install pandas numpy matplotlib seaborn
 To transform raw Netflix catalogue data into meaningful information through Python-based data analysis.
 
 ## Author
-**Prepared by:** Karthik Danthinada  
-**Institute:** Hanominds Lerning Technologies
-**Project:** Netflix Movies and TV Shows – Data Analysis Using Python
+* **Prepared by:** Karthik Danthinada  
+* **Institute:** Hanominds Lerning Technologies
+* **Project:** Netflix Movies and TV Shows – Data Analysis Using Python
 
 ## Project Type
 Exploratory Data Analysis (EDA)
