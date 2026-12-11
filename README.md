@@ -51,7 +51,14 @@ Netflix_Data_Analysis/
 
 ## 📈 Key Visualizations
 * 📊 **[View Netflix Dashboard](visualizations/netflix_dashboard_2.png)** 
-* 📊 **[View Netflix Dashboard](visualizations/netflix_dashboard_1.png)** 
+* 📊 **[View Content Type Chart](visualizations/content_type.png)** 
+* 📊 **[View Country Analysis Chart](visualizations/country_analysis.png)** 
+* 📊 **[View Genre Distribution Chart](visualizations/genre_distribution.png)** 
+* 📊 **[View Movie Duration Chart](visualizations/movie_duration.png)** 
+* 📊 **[View Rating by Type Chart](visualizations/rating_by_type.png)** 
+* 📊 **[View Release Year Distribution Chart](visualizations/release_year_distribution.png)**
+* 📊 **[View Yearly Additions Chart](visualizations/yearly_additions.png)** 
+ 
 
 ## Project Workflow
 1. Dataset Collection
