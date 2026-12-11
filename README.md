@@ -36,7 +36,7 @@ Netflix_Data_Analysis/
 │   └── Netflix_Data_Analysis.ipynb
 │
 ├── visualizations/
-│   └── Netflix_Da
+│   └── netflix_dashboard.png
 │
 ├── documentation/
 │   └── Netflix_Project_Report.pdf
@@ -50,9 +50,8 @@ Netflix_Data_Analysis/
 * 📁 **[Download Dataset (CSV)](dataset)**
 
 ## 📈 Key Visualizations
-### Dashboard
-![Netflix Dashboard](visualizations/netflix_dashboard_2.png)
-![Content Type](visualizations/content_type.png)
+* 📊 **[View Netflix Dashboard](visualizations/netflix_dashboard_2.png)** 
+* 📊 **[View Netflix Dashboard](visualizations/netflix_dashboard_1.png)** 
 
 ## Project Workflow
 1. Dataset Collection
