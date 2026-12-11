@@ -50,6 +50,7 @@ Netflix_Data_Analysis/
 * 📁 **[Download Dataset (CSV)](dataset)**
 
 ## 📈 Key Visualizations
+### Dashboard
 ![Netflix Dashboard](visualizations/netflix_dashboard_2.png)
 ![Content Type](visualizations/content_type.png)
 
